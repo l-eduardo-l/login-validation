@@ -3,7 +3,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-
+import "@/components/perfil/EditarPerfil.css"
 import { editarPerfil } from "@/app/actions/editarperfil";
 import { alterarSenha } from "@/app/actions/alterarSenha";
 
@@ -83,58 +83,61 @@ export default function EditarPerfil({
     }
 
     return (
-        <main>
-            <h1>Meu perfil</h1>
+        <div className="contPerfil">
 
-            <h2>Informações pessoais</h2>
+            <div className="contInput">
+                <h1>Meu perfil</h1>
 
-            <label>Nome</label>
-            <input
-                value={nomeAtual}
-                onChange={(e) => setNomeAtual(e.target.value)}
-            />
+                <h2>Informações pessoais</h2>
 
-            <label>Nome de usuário</label>
-            <input
-                value={usuarioAtual}
-                onChange={(e) => setUsuarioAtual(e.target.value)}
-            />
+                <label>Nome</label>
+                <input
+                    value={nomeAtual}
+                    onChange={(e) => setNomeAtual(e.target.value)}
+                />
 
-            <label>E-mail</label>
-            <input
-                type="email"
-                value={emailAtual}
-                onChange={(e) => setEmailAtual(e.target.value)}
-            />
+                <label>Nome de usuário</label>
+                <input
+                    value={usuarioAtual}
+                    onChange={(e) => setUsuarioAtual(e.target.value)}
+                />
 
-            <hr />
+                <label>E-mail</label>
+                <input
+                    type="email"
+                    value={emailAtual}
+                    onChange={(e) => setEmailAtual(e.target.value)}
+                />
 
-            <h2>Alterar senha</h2>
+                <hr />
 
-            <label>Senha atual</label>
-            <input
-                type="password"
-                value={senhaAtual}
-                onChange={(e) => setSenhaAtual(e.target.value)}
-            />
+                <h2>Alterar senha</h2>
 
-            <label>Nova senha</label>
-            <input
-                type="password"
-                value={novaSenha}
-                onChange={(e) => setNovaSenha(e.target.value)}
-            />
+                <label>Senha atual</label>
+                <input
+                    type="password"
+                    value={senhaAtual}
+                    onChange={(e) => setSenhaAtual(e.target.value)}
+                />
 
-            <label>Confirmar nova senha</label>
-            <input
-                type="password"
-                value={confirmaSenha}
-                onChange={(e) => setConfirmaSenha(e.target.value)}
-            />
+                <label>Nova senha</label>
+                <input
+                    type="password"
+                    value={novaSenha}
+                    onChange={(e) => setNovaSenha(e.target.value)}
+                />
 
-            {mensagem && <p>{mensagem}</p>}
+                <label>Confirmar nova senha</label>
+                <input
+                    type="password"
+                    value={confirmaSenha}
+                    onChange={(e) => setConfirmaSenha(e.target.value)}
+                />
 
-            <button
+                {mensagem && <p>{mensagem}</p>}
+            </div>
+            
+            <button className="botaoPerfil"
                 type="button"
                 onClick={salvarAlteracoes}
                 disabled={carregando}
@@ -142,6 +145,6 @@ export default function EditarPerfil({
                 {carregando ? "Salvando..." : "Salvar"}
             </button>
 
-        </main>
+        </div>
     );
 }

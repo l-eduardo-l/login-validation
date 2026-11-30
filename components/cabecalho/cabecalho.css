@@ -1,7 +1,7 @@
 .cont_cabecalho {
     height: 80px;
     width: 100%;
-    background-color: red;
+    background-color: rgb(120, 96, 185);
 
     display: flex;
     justify-content: space-between;
@@ -9,10 +9,8 @@
 }
 
 .logo_cabecalho {
-    background-color: purple;
     height: 30px;
     width: 30px;
-    border-radius: 20px;
     margin: 50px;
 }
 
@@ -52,6 +50,9 @@
     background: rgb(20, 17, 202);
 }
 
-.contButton {
-    margin-right: 50px;
+.contbutton {
+    display: flex;
+    gap: 10px;
+    margin-right: 50;
 }
+

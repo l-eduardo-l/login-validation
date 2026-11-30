@@ -57,7 +57,7 @@ export default function Votacao({ escolhaInicial }: VotacaoProps) {
                     disabled={carregando}
                 >
                     <h3>Trancar a faculdade</h3>
-                    <p>Desista dos seus sonhos e morra.</p>
+
                 </button>
 
                 <button
@@ -66,7 +66,7 @@ export default function Votacao({ escolhaInicial }: VotacaoProps) {
                     disabled={carregando}
                 >
                     <h3>Tenta mais uma vez, guerreiro</h3>
-                    <p>O Renato Cariane não gostaria de te ver fracassando.</p>
+
                 </button>
 
             </div>

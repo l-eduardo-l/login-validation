@@ -1,0 +1,9 @@
+.saudacao {
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 200px;
+    background-color: rgba(133, 125, 125, 0.068);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}

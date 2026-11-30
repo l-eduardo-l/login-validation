@@ -30,10 +30,9 @@ export default async function HomePage() {
 
             <CabecalhoHome />
 
-            <h1>Bem-vindo, {usuario.name}!</h1>
-
             <Votacao escolhaInicial={voto?.choice ?? null} />
-
+            
+            <h4 className="saudacao">logado com: {usuario.name}!</h4>
         </div>
     );
 }
