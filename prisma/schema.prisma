@@ -26,6 +26,8 @@ model User {
 
   // Relacionamento com as sessões do usuário.
   sessions  Session[]
+
+  Vote    Vote?
 }
 
 model Session {
@@ -47,4 +49,23 @@ model Session {
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
+}
+
+model Vote {
+  id        Int      @id @default(autoincrement())
+
+  // Identifica o usuário que realizou o voto.
+  userId    Int      @unique
+
+  // Guarda a opção escolhida.
+  choice    String
+
+  // Data em que o voto foi criado.
+  createdAt DateTime @default(now())
+
+  // Data da última alteração do voto.
+  updatedAt DateTime @updatedAt
+
+  // Relacionamento com User.
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 }

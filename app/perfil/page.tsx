@@ -14,7 +14,6 @@ export default async function PerfilPage() {
 
     return (
         <main>
-            <h1>Meu perfil</h1>
 
             <EditarPerfil
                 nome={usuario.name}

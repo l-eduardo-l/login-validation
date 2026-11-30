@@ -1,5 +1,5 @@
 .cont_cabecalho {
-    height: 50px;
+    height: 80px;
     width: 100%;
     background-color: red;
 
@@ -16,4 +16,42 @@
     margin: 50px;
 }
 
+.logoSite {
+    height: 40px;
+    width: 200px;
+    margin-left: 50px;
+}
 
+.conta {
+    width: 120px;
+    height: 25px;
+    border-radius: 5px;
+    border: none;
+    background: rgb(17, 82, 202);
+    font-size: 16px;
+    color: white;
+
+}
+
+.conta:hover {
+    cursor: pointer;
+    background: rgb(20, 17, 202);
+}
+
+.logout {
+    width: 120px;
+    height: 25px;
+    border-radius: 5px;
+    border: none;
+    background: rgb(17, 82, 202);
+    font-size: 16px;
+    color: white;}
+
+.logout:hover {
+    cursor: pointer;
+    background: rgb(20, 17, 202);
+}
+
+.contButton {
+    margin-right: 50px;
+}

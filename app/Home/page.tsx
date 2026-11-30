@@ -1,8 +1,12 @@
 
 import "./home.css";
+
 import { getSession } from "@/lib/session";
 import { redirect } from "next/navigation";
+import { prisma } from "@/lib/prisma";
+
 import CabecalhoHome from "@/components/cabecalho/cabecalho";
+import Votacao from "@/components/votacao/votacao";
 
 export default async function HomePage() {
 
@@ -14,12 +18,21 @@ export default async function HomePage() {
         redirect("/login");
     }
 
+    // Busca o voto que pertence ao usuário logado.
+    const voto = await prisma.vote.findUnique({
+        where: {
+            userId: usuario.id
+        }
+    });
+
     return (
         <div>
 
             <CabecalhoHome />
 
             <h1>Bem-vindo, {usuario.name}!</h1>
+
+            <Votacao escolhaInicial={voto?.choice ?? null} />
 
         </div>
     );
