@@ -42,7 +42,7 @@ export default function RegistroDeLogin() {
             // Se funcionar manda para a pagina do login 
             if (resultado.sucesso) {
                 setTimeout(() => {
-                    router.push("/login");
+                    router.push("/");
                 }, 1500);
             }
             
