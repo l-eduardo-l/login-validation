@@ -15,7 +15,7 @@ export default async function HomePage() {
 
     // Se não existir uma sessão válida, volta para o login.
     if (!usuario) {
-        redirect("/login");
+        redirect("/");
     }
 
     // Busca o voto que pertence ao usuário logado.
