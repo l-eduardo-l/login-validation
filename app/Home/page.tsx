@@ -1,5 +1,5 @@
 
-import "./home.css";
+import "./Home.css";
 
 import { getSession } from "@/lib/session";
 import { redirect } from "next/navigation";
