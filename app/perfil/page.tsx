@@ -9,7 +9,7 @@ export default async function PerfilPage() {
 
     // Se não estiver logado, volta para o login.
     if (!usuario) {
-        redirect("/login");
+        redirect("/");
     }
 
     return (
