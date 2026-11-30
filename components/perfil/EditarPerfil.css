@@ -24,7 +24,7 @@
     background: rgb(20, 17, 202);
 }
 
-.contPerfil:h1 {
+.contPerfil h1 {
     display: flex;
     justify-content: center;
     align-items: center;
